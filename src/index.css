@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Amiri", serif;
+  --font-display: "Space Grotesk", sans-serif;
+  
+  --color-royal-purple: #6A0DAD;
+  --color-neon-blue: #00FFFF;
+  --color-deep-void: #0D0214;
+  --color-glass-purple: rgba(106, 13, 173, 0.15);
+}
+
+@layer base {
+  body {
+    @apply antialiased bg-[#0D0214] text-white;
+  }
+}
+
+/* Custom prose styles for the Scaramouche Dashboard */
+.prose-dashboard {
+  @apply text-white/90;
+}
+
+.prose-dashboard strong {
+  @apply text-[#00FFFF] font-bold drop-shadow-[0_0_8px_rgba(0,255,255,0.5)];
+}
+
+.prose-dashboard em {
+  @apply text-[#6A0DAD] italic font-medium;
+}
+
+.prose-dashboard h2 {
+  @apply text-3xl font-display font-bold text-[#00FFFF] mb-6 tracking-tight;
+}
+
+.prose-dashboard h4 {
+  @apply text-xl font-display font-semibold text-[#6A0DAD] mt-8 mb-4 flex items-center gap-2;
+}
+
+.prose-dashboard hr {
+  @apply border-white/10 my-8;
+}
+
+.prose-dashboard ul {
+  @apply space-y-2 list-none p-0;
+}
+
+.prose-dashboard li {
+  @apply flex items-start gap-2;
+}
+
+/* Dashboard Glow Effects */
+.glow-purple {
+  box-shadow: 0 0 30px rgba(106, 13, 173, 0.3);
+}
+
+.glow-blue {
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
